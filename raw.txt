@@ -1,5 +1,4 @@
---// Converted by Yoolz ;))))
---//modified by voiderthedestroyer\\)--
+-- SS Stummy Guns --
 local Players            = game:GetService("Players")
 local ReplicatedStorage  = game:GetService("ReplicatedStorage")
 local RunService         = game:GetService("RunService")
